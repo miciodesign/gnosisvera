@@ -26,7 +26,7 @@ Una parola greca a settimana, il venerdì. Ogni studio: `content/studi/esegesi/<
 - [x] Logos (2026-11-13) (λόγος): Parola, ragione, discorso (prologo di Giovanni)
 - [x] Kairos (2026-11-20) (καιρός): il tempo opportuno, diverso da chronos
 - [x] Basileia (2026-11-27) (βασιλεία): regno, o meglio «regnare» di Dio
-- [ ] Charis (χάρις): grazia, dono, gratitudine
+- [x] Charis (2026-12-04) (χάρις): grazia, dono, gratitudine
 - [ ] Makarios (μακάριος): «beato» nelle beatitudini, perché non è «felice»
 - [ ] Ekklesia (ἐκκλησία): chiesa come convocazione
 - [ ] Anastasis (ἀνάστασις): risurrezione, e il verbo egeirō
