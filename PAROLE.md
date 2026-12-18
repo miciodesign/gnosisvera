@@ -28,7 +28,7 @@ Una parola greca a settimana, il venerdì. Ogni studio: `content/studi/esegesi/<
 - [x] Basileia (2026-11-27) (βασιλεία): regno, o meglio «regnare» di Dio
 - [x] Charis (2026-12-04) (χάρις): grazia, dono, gratitudine
 - [x] Makarios (2026-12-11) (μακάριος): «beato» nelle beatitudini, perché non è «felice»
-- [ ] Ekklesia (ἐκκλησία): chiesa come convocazione
+- [x] Ekklesia (2026-12-18) (ἐκκλησία): chiesa come convocazione
 - [ ] Anastasis (ἀνάστασις): risurrezione, e il verbo egeirō
 - [ ] Aletheia (ἀλήθεια): verità come «non nascosto»
 - [ ] Euangelion (εὐαγγέλιον): la «buona notizia» prima di essere un libro
