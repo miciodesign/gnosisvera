@@ -29,7 +29,7 @@ Una parola greca a settimana, il venerdì. Ogni studio: `content/studi/esegesi/<
 - [x] Charis (2026-12-04) (χάρις): grazia, dono, gratitudine
 - [x] Makarios (2026-12-11) (μακάριος): «beato» nelle beatitudini, perché non è «felice»
 - [x] Ekklesia (2026-12-18) (ἐκκλησία): chiesa come convocazione
-- [ ] Anastasis (ἀνάστασις): risurrezione, e il verbo egeirō
+- [x] Anastasis (2026-12-25) (ἀνάστασις): risurrezione, e il verbo egeirō
 - [ ] Aletheia (ἀλήθεια): verità come «non nascosto»
 - [ ] Euangelion (εὐαγγέλιον): la «buona notizia» prima di essere un libro
 - [ ] Pneuma (πνεῦμα): spirito, soffio, vento
