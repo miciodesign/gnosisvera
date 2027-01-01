@@ -30,7 +30,7 @@ Una parola greca a settimana, il venerdì. Ogni studio: `content/studi/esegesi/<
 - [x] Makarios (2026-12-11) (μακάριος): «beato» nelle beatitudini, perché non è «felice»
 - [x] Ekklesia (2026-12-18) (ἐκκλησία): chiesa come convocazione
 - [x] Anastasis (2026-12-25) (ἀνάστασις): risurrezione, e il verbo egeirō
-- [ ] Aletheia (ἀλήθεια): verità come «non nascosto»
+- [x] Aletheia (2027-01-01) (ἀλήθεια): verità come «non nascosto»
 - [ ] Euangelion (εὐαγγέλιον): la «buona notizia» prima di essere un libro
 - [ ] Pneuma (πνεῦμα): spirito, soffio, vento
 - [ ] Doxa (δόξα): gloria, peso, splendore
